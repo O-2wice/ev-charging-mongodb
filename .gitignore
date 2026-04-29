@@ -16,8 +16,11 @@ docs/generate_figures.py
 docs/generate_word_doc.py
 docs/__pycache__/
 
-# Internal project planning notes
+# Internal project planning and draft notes
 PLAN.md
+Instructions.md
+docs/final_documentation.md
+docs/llm_usage.md
 
 # Environment / credentials
 .env

@@ -1,7 +1,6 @@
 # EV Charging Network — MongoDB NoSQL Extension
 
 **Course:** Database + Models, Semester 2 — ELTE Faculty of Informatics  
-**Student:** Robert Ouko Oyombe | KFI3YI  
 **Date:** April 2026
 
 ---
