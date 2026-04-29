@@ -1,0 +1,29 @@
+# Exported NDJSON data — large files, regenerable by running export_oracle_to_json.py
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Word temporary lock files
+docs/~$*.docx
+
+# Backup snapshots created during editing
+docs/*.before_*.docx
+
+# Outdated doc-generation tooling (superseded by direct DOCX editing)
+docs/generate_figures.py
+docs/generate_word_doc.py
+docs/__pycache__/
+
+# Internal project planning notes
+PLAN.md
+
+# Environment / credentials
+.env
+*.env
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+desktop.ini
